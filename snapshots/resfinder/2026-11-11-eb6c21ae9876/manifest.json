@@ -1,0 +1,12 @@
+{
+  "source": "resfinder",
+  "version": "2026-11-11-eb6c21ae9876",
+  "releaseDate": "2026-11-11",
+  "sourceUrl": "https://bitbucket.org/genomicepidemiology/resfinder_db/commits/eb6c21ae9876b672950ee084630e7b3dfb1790e7",
+  "checkedAt": "2026-11-16T13:41:23.815178017Z",
+  "mirrored": [],
+  "listing": [
+    "commit\teb6c21ae9876b672950ee084630e7b3dfb1790e7",
+    "message\tBump version"
+  ]
+}
